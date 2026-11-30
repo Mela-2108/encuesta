@@ -1,6 +1,10 @@
+import styles from "./Footer.module.css";
+
 const Footer = () => (
-  <footer className="app-footer">
-    <p>Encuesta de la clase · Programación por Componentes</p>
+  <footer className={styles.footer}>
+    <p className={styles.text}>
+      Encuesta de la clase · Programación por Componentes
+    </p>
   </footer>
 );
 

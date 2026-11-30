@@ -1,0 +1,16 @@
+.option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.radio {
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.label {
+  font-weight: 400;
+  font-size: 0.95rem;
+  cursor: pointer;
+}

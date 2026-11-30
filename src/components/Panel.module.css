@@ -1,0 +1,15 @@
+.panel {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.title {
+  margin: 0 0 16px;
+  color: var(--accent-dark);
+  border-bottom: 1px dashed var(--border);
+  padding-bottom: 8px;
+  font-size: 1.35rem;
+}

@@ -1,16 +1,33 @@
-# React + Vite
+# Encuesta de la clase
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicación web desarrollada con React y Vite que implementa la estructura estática de una encuesta académica dividida en tres pantallas: Registro, Preguntas y Administración.
 
-Currently, two official plugins are available:
+## Requisitos previos
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Node.js (versión 18 o superior)
+- npm
 
-## React Compiler
+## Cómo ejecutar el proyecto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Clonar el repositorio e ingresar a la carpeta del proyecto:
+   ```bash
+   git clone [https://github.com/Mela-2108/encuesta.git](https://github.com/Mela-2108/encuesta.git)
+   cd encuesta
 
-## Expanding the Oxlint configuration
+2. Instalar las dependencias: 
+  '''bash 
+  npm install
+  '''
+3. Iniciar el servidor de desarrollo: 
+'''
+bash
+npm run dev 
+'''
+4. Abrir en el navegador la direccion local que muestra la terminal 
+(por defecto es la 'http://localhost:5174/')
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Declaración de uso de IA
+
+Se utilizó la inteligencia artificial como herramienta de apoyo para revisar la separación modular de los componentes en Vite, para resolver dudas con relación al código, verificar los atributos de accesibilidad (`htmlFor`, `aria-labelledby`, `aria-describedby`) y redactar las hojas de estilo CSS Modules tal como se realizó en clase.
+
+ Todo el código fue integrado, ejecutado y verificado manualmente en el navegador y DevTools.

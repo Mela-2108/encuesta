@@ -1,18 +1,20 @@
+import styles from "./QuestionCard.module.css";
+
 const formatProgress = (number, total) => `Pregunta ${number} de ${total}`;
 
 const QuestionCard = ({ question, number, total, children }) => (
   <fieldset
-    className="question-card"
+    className={styles.card}
     aria-describedby={`question-${question.id}-progress`}
   >
-    <legend>
+    <legend className={styles.legend}>
       {question.text}
       {question.required ? " *" : ""}
     </legend>
-    <p id={`question-${question.id}-progress`} className="progress-text">
+    <p id={`question-${question.id}-progress`} className={styles.progressText}>
       {formatProgress(number, total)}
     </p>
-    <div className="options-list">{children}</div>
+    <div className={styles.optionsList}>{children}</div>
   </fieldset>
 );
 
