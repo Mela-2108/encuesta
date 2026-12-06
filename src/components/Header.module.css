@@ -8,3 +8,10 @@
   color: var(--accent-dark);
   font-size: 2rem;
 }
+
+.progress {
+  margin: 8px 0 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--accent);
+}
