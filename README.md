@@ -16,7 +16,7 @@ Aplicación web desarrollada con React y Vite que implementa la estructura está
 
 2. Instalar las dependencias: 
   '''bash 
-  npm install
+  npm installa
   '''
 3. Iniciar el servidor de desarrollo: 
 '''
@@ -28,6 +28,16 @@ npm run dev
 
 ## Declaración de uso de IA
 
+## Laboratorio 1: Estructura estática y accesibilidad
+
 Se utilizó la inteligencia artificial como herramienta de apoyo para revisar la separación modular de los componentes en Vite, para resolver dudas con relación al código, verificar los atributos de accesibilidad (`htmlFor`, `aria-labelledby`, `aria-describedby`) y redactar las hojas de estilo CSS Modules tal como se realizó en clase.
 
  Todo el código fue integrado, ejecutado y verificado manualmente en el navegador y DevTools.
+
+
+ # Laboratorio 2: Interactividad, estado y eventos
+
+ Se utilizó la Inteligencia Artificial como herramienta de apoyo  para estructurar los manejadores de eventos (onChange y onClick),  calcular el contador de progreso derivado en Header.jsx, refactorizar Panel.jsx con useId() y auditar. Se realizaron consultas con respecto al cógigo puesto que en muchas partes me perdi y la IA fue una gran herrameinta para poder aclarar esas dudas. Así mismo, se recibió guía para elevar el estado answers con useState a App.jsx, actualizarlo sin mutaciones mediante el operador spread y conectar el flujo de datos (checked, value y onAnswer).
+
+ Todo el código fue integrado, ejecutado y verificado manualmente en el navegador, en React DevTools (Components y State) y mediante npm run lint y npm run build.
+ 
